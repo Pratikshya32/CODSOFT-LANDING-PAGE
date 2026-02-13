@@ -6,7 +6,6 @@ A modern **responsive landing page** built using **pure HTML, CSS, and JavaScrip
 
 ## 🚀 Live Preview
 
-> *Not hosted yet.*
 > You can clone the repository and open `index.html` directly in your browser.
 
 ---
