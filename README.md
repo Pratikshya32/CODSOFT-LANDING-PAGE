@@ -66,7 +66,8 @@ Below is a preview of the responsive landing page UI:
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/ananikets18/Responsive-landing-page-using-HTML-CSS-JS-.git
+   git clone https://github.com/Pratikshya32/Responsive-landing-page-using-HTML-CSS-JS-.git
+
    ```
 
 2. **Navigate into the project folder**
